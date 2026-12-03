@@ -107,10 +107,10 @@ export function HeroSection() {
       <div className="md:hidden bg-[#142238] text-white">
         <div className="relative w-full aspect-[3/4] max-h-[420px] overflow-hidden">
           <PhotoFrame
-            src="/images/hero/mobile-hero.jpg"
+            src="/images/hero/desktop-hero.jpg"
             alt="Plumbing technician in navy workwear working on residential copper pipework"
             className="w-full h-full"
-            imgClassName="object-cover object-top"
+            imgClassName="object-cover object-right"
             priority
             darkFallback
           />
@@ -120,16 +120,16 @@ export function HeroSection() {
           />
         </div>
 
-        <div className="container-flowridge pt-4 pb-8">
-          <span className="inline-block text-[11px] font-bold uppercase tracking-[0.14em] text-[#FF9A7A] mb-2.5">
+        <div className="container-flowridge pt-5 pb-7 px-5">
+          <span className="inline-block text-[11px] font-bold uppercase tracking-[0.14em] text-[#FF9A7A] mb-2">
             PROFESSIONAL PLUMBING &amp; HOME CARE
           </span>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white leading-[1.1] tracking-tight mb-3">
+          <h1 className="text-[clamp(30px,9vw,44px)] font-extrabold text-white leading-[1.08] tracking-tight mb-3">
             Plumbing problems.
             <br />
             Professional solutions.
           </h1>
-          <p className="text-sm sm:text-base text-[#EAF2F9] leading-relaxed mb-6">
+          <p className="text-sm sm:text-base text-[#EAF2F9] leading-relaxed mb-5">
             From everyday repairs to complete installations, discover practical plumbing
             solutions for your home and business.
           </p>

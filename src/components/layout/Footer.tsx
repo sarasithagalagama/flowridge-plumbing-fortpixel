@@ -5,10 +5,10 @@ import { FlowridgeLogo } from "@/components/ui/FlowridgeLogo";
 export function Footer() {
   return (
     <footer className="bg-[#142238] text-white no-print">
-      <div className="container-flowridge py-14 md:py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
+      <div className="container-flowridge py-10 md:py-16">
+        <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-12 gap-8">
           {/* Brand Column */}
-          <div className="lg:col-span-4 space-y-4">
+          <div className="col-span-2 lg:col-span-4 space-y-3">
             <FlowridgeLogo variant="white" showSubtext />
             <p className="text-[15px] text-[#EAF2F9] leading-relaxed max-w-sm">
               Expert solutions. Everyday peace of mind. Thoughtful residential and commercial

@@ -85,7 +85,6 @@ body {
 .flowridge-hero {
   position: relative;
   isolation: isolate;
-  display: flex;
   align-items: center;
   min-height: clamp(560px, 46vw, 720px);
   overflow: hidden;

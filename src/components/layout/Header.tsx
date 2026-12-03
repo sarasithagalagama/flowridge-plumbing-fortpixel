@@ -23,25 +23,12 @@ export function Header() {
 
   return (
     <header className="relative w-full bg-white border-b border-slate-200/80 z-50 no-print">
-      <div className="container-flowridge">
-        <div className="flex items-center justify-between h-16 md:h-[72px]">
-          {/* Mobile menu button */}
-          <div className="flex items-center gap-3 lg:hidden">
-            <button
-              type="button"
-              onClick={() => setMobileOpen(!mobileOpen)}
-              className="p-2 -ml-2 rounded-lg text-[#142238] hover:bg-[#F5F6F8] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#104D91]"
-              aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
-              aria-expanded={mobileOpen}
-            >
-              {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-            </button>
-          </div>
-
+      <div className="container-flowridge px-3 sm:px-4 md:px-6 lg:px-10">
+        <div className="flex items-center justify-between gap-2 sm:gap-3 h-16 md:h-[72px]">
           {/* Left: FLOWRIDGE Wordmark */}
           <Link
             href="/"
-            className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#104D91] rounded-lg"
+            className="shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#104D91] rounded-lg"
             aria-label="FLOWRIDGE Home"
           >
             <FlowridgeLogo variant="dark" showSubtext />
@@ -126,8 +113,8 @@ export function Header() {
             })}
           </nav>
 
-          {/* Right: Request Service CTA */}
-          <div className="flex items-center gap-3">
+          {/* Right: Request Service CTA + Mobile Hamburger */}
+          <div className="flex items-center gap-2 sm:gap-3">
             <Link
               href="/cost-estimator"
               className="hidden md:inline-flex items-center text-sm font-semibold text-[#142238] hover:text-[#104D91] px-3 py-2 transition-colors"
@@ -136,10 +123,20 @@ export function Header() {
             </Link>
             <Link
               href="/request-service"
-              className="inline-flex items-center gap-1.5 bg-[#142238] hover:bg-[#104D91] text-white text-xs sm:text-sm font-semibold px-3.5 sm:px-5 py-2.5 rounded-full transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F47750]"
+              className="inline-flex items-center justify-center bg-[#142238] hover:bg-[#104D91] text-white text-[11px] sm:text-xs md:text-sm font-semibold h-10 md:h-auto px-3 sm:px-3.5 md:px-5 md:py-2.5 rounded-full whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F47750]"
             >
-              <span>Request Service</span>
+              <span className="hidden min-[360px]:inline">Request Service</span>
+              <span className="min-[360px]:hidden">Request</span>
             </Link>
+            <button
+              type="button"
+              onClick={() => setMobileOpen(!mobileOpen)}
+              className="lg:hidden inline-flex items-center justify-center w-11 h-11 -mr-1 rounded-lg text-[#142238] hover:bg-[#F5F6F8] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#104D91]"
+              aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
+              aria-expanded={mobileOpen}
+            >
+              {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
           </div>
         </div>
       </div>
