@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #172332;
+  --navy: #142238;
+  --blue: #104d91;
+  --coral: #f47750;
+  --coral-hover: #e5633a;
+  --coral-text: #c2411a;
+  --coral-light: #ff9a7a;
+  --ice: #eaf2f9;
+  --soft-grey: #f5f6f8;
+  --text-primary: #172332;
+  --text-secondary: #5c6672;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-navy: var(--navy);
+  --color-blue: var(--blue);
+  --color-coral: var(--coral);
+  --color-coral-hover: var(--coral-hover);
+  --color-coral-text: var(--coral-text);
+  --color-coral-light: var(--coral-light);
+  --color-ice: var(--ice);
+  --color-soft-grey: var(--soft-grey);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --font-sans: var(--font-jakarta), var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+.container-flowridge {
+  width: 100%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+@media (min-width: 768px) {
+  .container-flowridge {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-flowridge {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+
+.flowridge-hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: clamp(560px, 46vw, 720px);
+  overflow: hidden;
+  background: #142238;
+}
+
+.flowridge-hero-media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.flowridge-hero-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center right;
+}
+
+.flowridge-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(20, 34, 56, 0.85) 0%,
+    rgba(20, 34, 56, 0.55) 35%,
+    rgba(20, 34, 56, 0) 75%
+  );
+}
+
+.flowridge-hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding: 64px 40px 100px;
+  color: #ffffff;
+  opacity: 1;
+  visibility: visible;
+}
+
+.flowridge-hero-copy {
+  max-width: 620px;
+}
